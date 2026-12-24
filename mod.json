@@ -1,0 +1,67 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"ios": "2.2091"
+	   "android": "2.2091"
+	},
+	"id": "kathy.cosmetic-orbs",
+	"name": "Cosmetic Mana Orbs",
+	"version": "v1.5.0",
+	"developer": "Kathy",
+	"description": "Vanilla orb, star and diamond animations on new bests and completions, with styles, jackpots and stats. Display only.",
+	"tags": [
+		"cosmetic",
+		"gameplay",
+		"offline"
+	],
+	"resources": {
+		"sprites": [
+			"resources/*.png"
+		]
+	},
+	"settings": {
+		"on-new-best": {
+			"type": "bool",
+			"name": "Play on New Best",
+			"description": "Play the orb animation when you set a new personal best.",
+			"default": true
+		},
+		"on-complete": {
+			"type": "bool",
+			"name": "Play on Completion",
+			"description": "Play the orb and star animation when you complete a level.",
+			"default": true
+		},
+		"special-runs": {
+			"type": "bool",
+			"name": "Practice and Start Pos",
+			"description": "Also play the completion animation in practice mode, from start positions and with ignore damage.",
+			"default": true
+		},
+		"unrated-orbs": {
+			"type": "int",
+			"name": "Unrated Level Orbs",
+			"description": "How many orbs an <cy>unrated</c> level shows, unless you set an amount with the orb button on its level page.\n\n<cg>Display only.</c> Your real balance never changes.",
+			"default": 125,
+			"min": 10,
+			"max": 9999999,
+			"control": {
+				"slider": false,
+				"input": true
+			}
+		},
+		"unrated-stars": {
+			"type": "int",
+			"name": "Unrated Level Stars",
+			"description": "How many stars (or moons) an <cy>unrated</c> level shows when you complete it. 0 turns it off.\n\n<cg>Display only.</c> Your real stars never change.",
+			"default": 4,
+			"min": 0,
+			"max": 9999999,
+			"control": {
+				"slider": false,
+				"input": true
+			}
+		}
+	}
+}
